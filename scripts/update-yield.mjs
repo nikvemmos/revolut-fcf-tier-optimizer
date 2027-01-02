@@ -80,6 +80,8 @@ try {
   console.warn(`Keeping previous €STR series: ${error.message}`);
 }
 
+if (history.length < (current.history ?? []).length) throw new Error('Refusing to write a shorter history');
+
 const next = {
   isin: ISIN,
   shareClass: 'Fidelity ILF The Euro Fund, Class R Flex Distributing',

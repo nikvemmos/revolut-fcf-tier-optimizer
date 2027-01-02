@@ -98,6 +98,8 @@ tbody th { font-weight: 400; }
   font-style: italic;
 }
 .rates { max-width: 440px; font-size: 16px; margin-top: 8px; }
+.rates.wide { max-width: none; }
+.rates.wide td:last-child { font-weight: 400; }
 .rates caption { text-align: left; font-size: 15px; color: var(--soft); padding-bottom: 6px; }
 .rates td:last-child { font-weight: 600; }
 
@@ -112,6 +114,10 @@ tbody th { font-weight: 400; }
 .fig-estr { fill: none; stroke: #9aa1ad; stroke-width: 1.5; }
 .fig-fund { fill: none; stroke: var(--ink); stroke-width: 2; }
 .fig-dot { fill: var(--ink); }
+.fig-label { fill: var(--ink); font: 600 13px var(--serif); }
+.gain { stroke: #9aa1ad; stroke-width: 1.5; }
+.gain-plus { stroke: var(--pen); stroke-dasharray: 5 4; }
+.gain-top { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
 .fig figcaption { font-size: 15px; color: var(--soft); margin-top: 8px; }
 
 /* Footnotes */
